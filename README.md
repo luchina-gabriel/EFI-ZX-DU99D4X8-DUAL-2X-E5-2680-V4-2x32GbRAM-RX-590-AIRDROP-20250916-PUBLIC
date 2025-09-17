@@ -1,5 +1,7 @@
 # Hackintosh, ZX DU99D4X8 C612 Dual Socket, 2x Intel Xeon E5 2680 V4, 2x 32Gb DDR4 [64Gb Total], AMD Radeon RX 590
 
+<img width="1988" height="1186" alt="Portfolio" src="https://github.com/user-attachments/assets/6f0f3b14-1e94-49de-99e4-8393f927838b" />
+
 # Basic Information
 
 **Latest working macOS**: macOS Tahoe (26.0)
